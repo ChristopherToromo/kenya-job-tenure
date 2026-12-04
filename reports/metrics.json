@@ -1,0 +1,290 @@
+{
+  "sample_flow": {
+    "all_individuals": 71239,
+    "paid_employees": 6949,
+    "aged_15_64": 6622,
+    "with_start_date_and_weight": 6616,
+    "plausible_tenure": 6575
+  },
+  "employees_represented_millions": 5.47,
+  "start_month_known_share": 0.83,
+  "tenure": {
+    "short_share": 0.214,
+    "short_share_ci": [
+      0.195,
+      0.232
+    ],
+    "median_elapsed_years": 3.75,
+    "share_10_years_plus": 0.212,
+    "new_hires_still_there": {
+      "1y": 0.549,
+      "2y": 0.464,
+      "5y": 0.294,
+      "10y": 0.113
+    },
+    "median_completed_years_steady_state": 1.5738176842845994,
+    "median_completed_years_with_3pct_growth": 1.8980914970224805
+  },
+  "new_hire_survival": {
+    "formality": {
+      "Formal (PAYE deducted)": {
+        "still_after_1y": 0.817,
+        "still_after_5y": 0.744,
+        "median_years": 7.64484189065936
+      },
+      "Informal (no PAYE)": {
+        "still_after_1y": 0.514,
+        "still_after_5y": 0.214,
+        "median_years": 1.1137471924918505
+      }
+    },
+    "employer": {
+      "Government (incl. TSC, county, BOM)": {
+        "still_after_1y": 0.971,
+        "still_after_5y": 0.932,
+        "median_years": 9.223987389934294
+      },
+      "Formal private company": {
+        "still_after_1y": 0.655,
+        "still_after_5y": 0.429,
+        "median_years": 3.2968115677826395
+      },
+      "Informal business (jua kali)": {
+        "still_after_1y": 0.507,
+        "still_after_5y": 0.217,
+        "median_years": 1.1032595394891567
+      },
+      "Private household (domestic)": {
+        "still_after_1y": 0.434,
+        "still_after_5y": 0.184,
+        "median_years": 0.8837262455666538
+      }
+    }
+  },
+  "short_share_by_group": {
+    "Formality": {
+      "Formal (PAYE deducted)": 0.103,
+      "Informal (no PAYE)": 0.265
+    },
+    "Contract": {
+      "A Written Contract": 0.123,
+      "Verbal Agreement": 0.291,
+      "No Contract": 0.173,
+      "Not Stated": 0.331
+    },
+    "Employer": {
+      "Government (incl. TSC, county, BOM)": 0.079,
+      "NGO / faith-based / other": 0.159,
+      "Formal private company": 0.177,
+      "Informal business (jua kali)": 0.257,
+      "Small-scale farm": 0.269,
+      "Private household (domestic)": 0.327
+    },
+    "Education": {
+      "Primary or less": 0.253,
+      "Some secondary": 0.262,
+      "Completed secondary (KCSE)": 0.216,
+      "TVET / certificate / diploma": 0.155,
+      "University": 0.118
+    },
+    "Sex": {
+      "Female": 0.233,
+      "Male": 0.204
+    },
+    "Age": {
+      "15-24": 0.456,
+      "25-34": 0.229,
+      "35-44": 0.149,
+      "45-54": 0.131,
+      "55-64": 0.128
+    },
+    "Area": {
+      "Rural": 0.217,
+      "Urban": 0.211
+    },
+    "Industry": {
+      "Public administration": 0.036,
+      "Health & social work": 0.073,
+      "Education": 0.102,
+      "Transport": 0.167,
+      "Other services": 0.176,
+      "Manufacturing": 0.185,
+      "Security": 0.218,
+      "Agriculture": 0.248,
+      "Trade": 0.252,
+      "Hospitality": 0.284,
+      "Construction": 0.332,
+      "Domestic work": 0.381
+    }
+  },
+  "median_years_by_group": {
+    "Formality": {
+      "Formal (PAYE deducted)": 5.92,
+      "Informal (no PAYE)": 2.83
+    },
+    "Contract": {
+      "A Written Contract": 5.42,
+      "Verbal Agreement": 2.5,
+      "No Contract": 4.08,
+      "Not Stated": 2.25
+    },
+    "Employer": {
+      "Government (incl. TSC, county, BOM)": 6.58,
+      "NGO / faith-based / other": 3.83,
+      "Formal private company": 4.08,
+      "Informal business (jua kali)": 3.0,
+      "Small-scale farm": 3.58,
+      "Private household (domestic)": 2.33
+    },
+    "Education": {
+      "Primary or less": 3.58,
+      "Some secondary": 2.83,
+      "Completed secondary (KCSE)": 3.58,
+      "TVET / certificate / diploma": 4.08,
+      "University": 5.17
+    },
+    "Sex": {
+      "Female": 3.33,
+      "Male": 3.92
+    },
+    "Age": {
+      "15-24": 1.08,
+      "25-34": 2.83,
+      "35-44": 5.75,
+      "45-54": 9.08,
+      "55-64": 11.58
+    },
+    "Area": {
+      "Rural": 4.0,
+      "Urban": 3.58
+    },
+    "Industry": {
+      "Public administration": 9.33,
+      "Health & social work": 3.58,
+      "Education": 5.5,
+      "Transport": 4.25,
+      "Other services": 3.75,
+      "Manufacturing": 3.83,
+      "Security": 4.0,
+      "Agriculture": 4.08,
+      "Trade": 2.75,
+      "Hospitality": 2.83,
+      "Construction": 2.58,
+      "Domestic work": 1.5
+    }
+  },
+  "odds_ratios": {
+    "Formality: Formal (PAYE deducted)": {
+      "odds_ratio": 1.149,
+      "lower_95": 0.654,
+      "upper_95": 2.019,
+      "p": 0.63
+    },
+    "Contract: A Written Contract": {
+      "odds_ratio": 0.895,
+      "lower_95": 0.624,
+      "upper_95": 1.286,
+      "p": 0.549
+    },
+    "Contract: No Contract": {
+      "odds_ratio": 0.556,
+      "lower_95": 0.434,
+      "upper_95": 0.712,
+      "p": 0.0
+    },
+    "Contract: Not Stated": {
+      "odds_ratio": 1.209,
+      "lower_95": 0.9,
+      "upper_95": 1.624,
+      "p": 0.207
+    },
+    "Employer: Formal private company": {
+      "odds_ratio": 0.903,
+      "lower_95": 0.668,
+      "upper_95": 1.221,
+      "p": 0.507
+    },
+    "Employer: Government (incl. TSC, county, BOM)": {
+      "odds_ratio": 0.669,
+      "lower_95": 0.389,
+      "upper_95": 1.152,
+      "p": 0.147
+    },
+    "Employer: NGO / faith-based / other": {
+      "odds_ratio": 0.794,
+      "lower_95": 0.472,
+      "upper_95": 1.336,
+      "p": 0.385
+    },
+    "Employer: Private household (domestic)": {
+      "odds_ratio": 1.293,
+      "lower_95": 0.832,
+      "upper_95": 2.01,
+      "p": 0.254
+    },
+    "Employer: Small-scale farm": {
+      "odds_ratio": 1.099,
+      "lower_95": 0.821,
+      "upper_95": 1.47,
+      "p": 0.527
+    },
+    "Education: Completed secondary (KCSE)": {
+      "odds_ratio": 0.735,
+      "lower_95": 0.584,
+      "upper_95": 0.926,
+      "p": 0.009
+    },
+    "Education: Some secondary": {
+      "odds_ratio": 0.785,
+      "lower_95": 0.58,
+      "upper_95": 1.062,
+      "p": 0.117
+    },
+    "Education: TVET / certificate / diploma": {
+      "odds_ratio": 0.815,
+      "lower_95": 0.565,
+      "upper_95": 1.176,
+      "p": 0.275
+    },
+    "Education: University": {
+      "odds_ratio": 0.869,
+      "lower_95": 0.504,
+      "upper_95": 1.496,
+      "p": 0.612
+    },
+    "Sex: Female": {
+      "odds_ratio": 1.114,
+      "lower_95": 0.928,
+      "upper_95": 1.337,
+      "p": 0.246
+    },
+    "Area: Urban": {
+      "odds_ratio": 1.06,
+      "lower_95": 0.86,
+      "upper_95": 1.306,
+      "p": 0.586
+    },
+    "Age (+10 years)": {
+      "odds_ratio": 0.581,
+      "lower_95": 0.515,
+      "upper_95": 0.656,
+      "p": 0.0
+    },
+    "Union member": {
+      "odds_ratio": 0.545,
+      "lower_95": 0.326,
+      "upper_95": 0.913,
+      "p": 0.021
+    },
+    "Each extra employer benefit": {
+      "odds_ratio": 0.817,
+      "lower_95": 0.71,
+      "upper_95": 0.939,
+      "p": 0.004
+    }
+  },
+  "predictability_cv_auc": {
+    "logistic_regression": 0.712,
+    "lightgbm": 0.728
+  }
+}

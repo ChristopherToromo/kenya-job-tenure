@@ -1,0 +1,25 @@
+{
+  "params": {
+    "Intercept": -0.872491,
+    "C(formality, Treatment(\"Informal (no PAYE)\"))[T.Formal (PAYE deducted)]": 0.138732,
+    "C(contract, Treatment(\"Verbal Agreement\"))[T.A Written Contract]": -0.110578,
+    "C(contract, Treatment(\"Verbal Agreement\"))[T.No Contract]": -0.58671,
+    "C(contract, Treatment(\"Verbal Agreement\"))[T.Not Stated]": 0.189866,
+    "C(employer, Treatment(\"Informal business (jua kali)\"))[T.Formal private company]": -0.102069,
+    "C(employer, Treatment(\"Informal business (jua kali)\"))[T.Government (incl. TSC, county, BOM)]": -0.401312,
+    "C(employer, Treatment(\"Informal business (jua kali)\"))[T.NGO / faith-based / other]": -0.230599,
+    "C(employer, Treatment(\"Informal business (jua kali)\"))[T.Private household (domestic)]": 0.257074,
+    "C(employer, Treatment(\"Informal business (jua kali)\"))[T.Small-scale farm]": 0.094015,
+    "C(edu, Treatment(\"Primary or less\"))[T.Completed secondary (KCSE)]": -0.307414,
+    "C(edu, Treatment(\"Primary or less\"))[T.Some secondary]": -0.242405,
+    "C(edu, Treatment(\"Primary or less\"))[T.TVET / certificate / diploma]": -0.204525,
+    "C(edu, Treatment(\"Primary or less\"))[T.University]": -0.140827,
+    "C(sex, Treatment(\"Male\"))[T.Female]": 0.107977,
+    "C(urban_rural, Treatment(\"Rural\"))[T.Urban]": 0.057975,
+    "age_10y": -0.542287,
+    "union": -0.606229,
+    "benefits": -0.202641
+  },
+  "age_centre": 35,
+  "age_scale": 10
+}
